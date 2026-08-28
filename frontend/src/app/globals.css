@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --card-bg: #ffffff;
+  --card-hover: #f1f5f9;
+  --card-border: #e2e8f0;
+  --map-bg: #f1f5f9;
+  --map-land: #cbd5e1;
+  --map-stroke: #94a3b8;
+  --map-hover: #94a3b8;
+  --header-bg: rgba(255, 255, 255, 0.85);
+  --modal-bg: #ffffff;
+  --subtext: #64748b;
+  --sparkline-track: #e2e8f0;
+}
+
+.dark {
+  --background: #090a0f;
+  --foreground: #f1f5f9;
+  --card-bg: #12141c;
+  --card-hover: #181b26;
+  --card-border: #202434;
+  --map-bg: #0a0c14;
+  --map-land: #181c2b;
+  --map-stroke: #262d45;
+  --map-hover: #21273d;
+  --header-bg: rgba(9, 10, 15, 0.85);
+  --modal-bg: #10131f;
+  --subtext: #94a3b8;
+  --sparkline-track: rgba(15, 23, 42, 0.6);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Custom glowing and pulsing utilities */
+.glow-aws {
+  box-shadow: 0 0 15px rgba(255, 153, 0, 0.4);
+}
+
+.glow-azure {
+  box-shadow: 0 0 15px rgba(0, 120, 212, 0.4);
+}
+
+.glow-critical {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.6);
+}
+
+.glow-warning {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.5);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0d0f17;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #202434;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
